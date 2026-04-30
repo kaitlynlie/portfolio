@@ -107,7 +107,7 @@ export default function Projects({ onClose }: ProjectsProps) {
       link: "https://github.com/kaitlynlie/cafestop",
     },
     aoxa: { 
-      category: "freelance",
+      category: "frontend",
       title: "Aoxa",
       description: "Frontend mockup for a website to book local experts for home, office, or personal needs.",
       // tech: [
@@ -385,7 +385,7 @@ export default function Projects({ onClose }: ProjectsProps) {
             </div>
 
             <div className={styles.section}>
-              <h2>Freelance Mockups</h2>
+              <h2>Frontend Mockups</h2>
               <div className={styles.line} />
               <div className={styles.items}>
                 <div
