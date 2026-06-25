@@ -63,6 +63,8 @@ import aoxamockup from "./aoxamockup.avif"
 import aoxa from "./aoxa.avif"
 import atpsych from "./atpsych.avif"
 import mute from "./Mute.avif"
+import psg from "./psg.avif"
+import psgwebsite from "./psgwebsite.avif"
 
 export {
     home,
@@ -129,5 +131,7 @@ export {
     aoxamockup,
     aoxa,
     atpsych,
-    mute
+    mute,
+    psg,
+    psgwebsite
 }

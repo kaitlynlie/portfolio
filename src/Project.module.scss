@@ -501,7 +501,7 @@
             width: 100%;
             margin-bottom: .75rem;
             margin-left: .25rem;
-            margin-right: .25rem;
+            margin-right: .5rem;
             h2 {
                 font-size: 1rem;
                 line-height: 1.75rem;
@@ -510,6 +510,7 @@
             }
             p {
                 margin-top: 0.5rem;
+                margin-right: 0.5rem;
                 font-size: .85rem;
             }
             ul {
@@ -542,6 +543,40 @@
                     width: 100%;
                 }
             }
+            .testimonial {
+                margin-top: 1rem;
+                margin-right: 0.5rem;
+                border: 1px solid #7f9db9;
+                background-color: #ffffff;
+                font-size: .72rem;
+                font-family: Tahoma, sans-serif;
+                color: #333;
+                line-height: 1.6;
+                font-style: italic;
+                padding: .75rem;
+                box-shadow: inset 1px 1px 0 #ffffff, inset -1px -1px 0 #e0e0e0;
+                margin-bottom: 0.5rem;
+                .testimoniallabel {
+                    font-style: normal;
+                    font-weight: 700;
+                    font-size: .7rem;
+                    color: #003399;
+                    margin: 0 0 .375rem 0;
+                    font-family: Tahoma, sans-serif;
+                }
+
+                p {
+                    margin: 0;
+                }
+
+                .testimonialauthor {
+                    margin-top: .5rem;
+                    font-style: normal;
+                    font-weight: 600;
+                    font-size: .7rem;
+                    color: #555;
+                }
+                }
             .projectLinks {
                 display: flex;
                 flex-direction: row;

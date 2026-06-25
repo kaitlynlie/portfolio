@@ -1,7 +1,7 @@
 import { useState } from "react";
 import styles from "./Project.module.scss";
 import clsx from "clsx";
-import { aoxa, aoxamockup, atpsych, cafestop, cascade, css, digitalocean, django, documents, flask, github, html, javascript, network, pantry, programs, projects, properties, python, react, roomu, shared, skills, stroke, supabase, ttt, typescript } from "./assets";
+import { aoxa, aoxamockup, atpsych, cafestop, cascade, css, digitalocean, django, documents, flask, github, html, javascript, network, pantry, programs, projects, properties, psg, psgwebsite, python, react, roomu, shared, skills, stroke, supabase, ttt, typescript } from "./assets";
 import { useWindowControls } from "./windows";
 import { back, forward, up, search, folderopen, startmenu, go, roomumock, pantrymock, tttmock, cafestopmock } from "./assets";
 
@@ -29,7 +29,8 @@ export default function Projects({ onClose }: ProjectsProps) {
   type tttId = "ttt";
   type cafestopId = "cafestop";
   type aoxaId = "aoxa";
-  type atpsychId = "atpsych"
+  type atpsychId = "atpsych";
+  type projectsmileId = "projectsmile";
 
   type View =
   | { type: "home" }
@@ -39,7 +40,8 @@ export default function Projects({ onClose }: ProjectsProps) {
   | { type: "ttt"; id: tttId }
   | { type: "cafestop"; id: cafestopId }
   | { type: "aoxa", id: aoxaId }
-  | { type: "atpsych", id: atpsychId};
+  | { type: "atpsych", id: atpsychId}
+  | { type: "projectsmile"; id: projectsmileId };
 
   const projectsData = {
     roomu: {
@@ -126,6 +128,14 @@ export default function Projects({ onClose }: ProjectsProps) {
       { name: "CSS", icon: css },
       ],
       live: "https://aggietranscript.ucdavis.edu",
+    },
+    projectsmile: {
+      category: "client",
+      title: "Project Smile Global",
+      description: "A website for Project Smile Global, a nonprofit organization. Designed and built to help visitors immediately connect with their mission and the communities they serve.",
+      image: psgwebsite, 
+      live: "https://projectsmileglobal.org", 
+      testimonial: "From the very first conversation, Kaitlyn took the time to truly understand who we are... — Project Smile Global Team",
     },
   };
 
@@ -385,6 +395,20 @@ export default function Projects({ onClose }: ProjectsProps) {
             </div>
 
             <div className={styles.section}>
+              <h2>Client Work</h2>
+              <div className={styles.line} />
+              <div className={styles.items}>
+                <div
+                  className={styles.item}
+                  onClick={() => navigateTo({ type: "projectsmile", id: "projectsmile" })}
+                >
+                  <img src={psg} alt="Project Smile Global" />
+                  <p>Project Smile Global</p>
+                </div>
+              </div>
+            </div>
+
+            <div className={styles.section}>
               <h2>Frontend Mockups</h2>
               <div className={styles.line} />
               <div className={styles.items}>
@@ -592,6 +616,27 @@ export default function Projects({ onClose }: ProjectsProps) {
             <div className={styles.projectLinks}>
               <a href={projectsData[currentView.id].live} target="_blank">Live Site</a>
               {/* <a href={projectsData[currentView.id].link} target="_blank">Github Link</a> */}
+            </div>
+          </div>
+        )}
+
+        {currentView.type === "projectsmile" && (
+          <div className={styles.project}>
+            <h2>{projectsData[currentView.id].title}</h2>
+            <p>{projectsData[currentView.id].description}</p>
+
+            <div className={styles.projectImage}>
+              <img src={projectsData[currentView.id].image} alt={projectsData[currentView.id].title} />
+            </div>
+
+            <div className={styles.projectLinks}>
+              <a href={projectsData[currentView.id].live} target="_blank">Live Site</a>
+            </div>
+
+            <div className={styles.testimonial}>
+              <p className={styles.testimoniallabel}>Testimonial</p>
+              <p>"From the very first conversation, Kaitlyn took the time to truly understand who we are, our mission, our values, and the communities we serve. She didn't just execute our brief, she brought forward thoughtful ideas that elevated how we present our work and tell our story visually. We wholeheartedly recommend Kaitlyn to any organization looking for a web designer who goes above and beyond."</p>
+              <p className={styles.testimonialauthor}>- Project Smile Global Team</p>
             </div>
           </div>
         )}
