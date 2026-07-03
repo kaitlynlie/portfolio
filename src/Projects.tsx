@@ -1,7 +1,7 @@
 import { useState } from "react";
 import styles from "./Project.module.scss";
 import clsx from "clsx";
-import { aoxa, aoxamockup, atpsych, cafestop, cascade, css, digitalocean, django, documents, flask, github, html, javascript, network, pantry, programs, projects, properties, psg, psgwebsite, python, react, roomu, shared, skills, stroke, supabase, ttt, typescript } from "./assets";
+import { aoxamockup, atpsych, cafestop, cascade, css, digitalocean, django, documents, flask, github, html, javascript, network, pantry, programs, projects, properties, psg, psgwebsite, python, react, roomu, shared, skills, stroke, supabase, ttt, typescript } from "./assets";
 import { useWindowControls } from "./windows";
 import { back, forward, up, search, folderopen, startmenu, go, roomumock, pantrymock, tttmock, cafestopmock } from "./assets";
 
