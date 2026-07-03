@@ -408,7 +408,7 @@ export default function Projects({ onClose }: ProjectsProps) {
               </div>
             </div>
 
-            <div className={styles.section}>
+            {/* <div className={styles.section}>
               <h2>Frontend Mockups</h2>
               <div className={styles.line} />
               <div className={styles.items}>
@@ -420,7 +420,7 @@ export default function Projects({ onClose }: ProjectsProps) {
                   <p>Aoxa</p>
                 </div>
               </div>
-            </div>
+            </div> */}
 
             <div className={styles.section}>
               <h2>Just for Fun</h2>
