@@ -104,6 +104,17 @@ function Footer({ windows, onSelect, onOpenWindow, onLogOff, onShutdown }: Foote
                     </div>
                   </button>
 
+                  <button onClick={() => { onOpenWindow("client-work"); setStartOpen(false); }}>
+                    <div className={clsx(styles.image)}>
+                      <img src={projects} alt="projects" />
+                    </div>
+
+                    <div className={clsx(styles.label)}>
+                      <h3>Client Work</h3>
+                      <p>See my work for clients</p>
+                    </div>
+                  </button>
+
                   <button onClick={() => { onOpenWindow("workexperience"); setStartOpen(false); }}>
                     <div className={clsx(styles.image)}>
                       <img src={briefcase} alt="briefcase" />

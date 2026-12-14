@@ -1,7 +1,7 @@
 import { useState } from "react";
 import styles from "./Project.module.scss";
 import clsx from "clsx";
-import { aoxamockup, atpsych, cafestop, cascade, css, digitalocean, django, documents, flask, github, html, javascript, network, pantry, programs, projects, properties, psg, psgwebsite, python, react, roomu, shared, skills, stroke, supabase, ttt, typescript } from "./assets";
+import { aoxamockup, atpsych, cafestop, cascade, css, digitalocean, django, documents, flask, github, html, javascript, network, pantry, programs, projects, properties, python, react, roomu, shared, skills, stroke, supabase, ttt, typescript } from "./assets";
 import { useWindowControls } from "./windows";
 import { back, forward, up, search, folderopen, startmenu, go, roomumock, pantrymock, tttmock, cafestopmock } from "./assets";
 
@@ -30,7 +30,7 @@ export default function Projects({ onClose }: ProjectsProps) {
   type cafestopId = "cafestop";
   type aoxaId = "aoxa";
   type atpsychId = "atpsych";
-  type projectsmileId = "projectsmile";
+  // type projectsmileId = "projectsmile";
 
   type View =
   | { type: "home" }
@@ -41,7 +41,7 @@ export default function Projects({ onClose }: ProjectsProps) {
   | { type: "cafestop"; id: cafestopId }
   | { type: "aoxa", id: aoxaId }
   | { type: "atpsych", id: atpsychId}
-  | { type: "projectsmile"; id: projectsmileId };
+  // | { type: "projectsmile"; id: projectsmileId };
 
   const projectsData = {
     roomu: {
@@ -129,14 +129,14 @@ export default function Projects({ onClose }: ProjectsProps) {
       ],
       live: "https://aggietranscript.ucdavis.edu",
     },
-    projectsmile: {
-      category: "client",
-      title: "Project Smile Global",
-      description: "A website for Project Smile Global, a nonprofit organization. Designed and built to help visitors immediately connect with their mission and the communities they serve.",
-      image: psgwebsite, 
-      live: "https://projectsmileglobal.org", 
-      testimonial: "From the very first conversation, Kaitlyn took the time to truly understand who we are... — Project Smile Global Team",
-    },
+    // projectsmile: {
+    //   category: "client",
+    //   title: "Project Smile Global",
+    //   description: "A website for Project Smile Global, a nonprofit organization. Designed and built to help visitors immediately connect with their mission and the communities they serve.",
+    //   image: psgwebsite, 
+    //   live: "https://projectsmileglobal.org", 
+    //   testimonial: "From the very first conversation, Kaitlyn took the time to truly understand who we are... — Project Smile Global Team",
+    // },
   };
 
   const [history, setHistory] = useState<View[]>([{ type: "home" }]);
@@ -394,7 +394,7 @@ export default function Projects({ onClose }: ProjectsProps) {
               </div>
             </div>
 
-            <div className={styles.section}>
+            {/* <div className={styles.section}>
               <h2>Client Work</h2>
               <div className={styles.line} />
               <div className={styles.items}>
@@ -406,7 +406,7 @@ export default function Projects({ onClose }: ProjectsProps) {
                   <p>Project Smile Global</p>
                 </div>
               </div>
-            </div>
+            </div> */}
 
             {/* <div className={styles.section}>
               <h2>Frontend Mockups</h2>
@@ -620,7 +620,7 @@ export default function Projects({ onClose }: ProjectsProps) {
           </div>
         )}
 
-        {currentView.type === "projectsmile" && (
+        {/* {currentView.type === "projectsmile" && (
           <div className={styles.project}>
             <h2>{projectsData[currentView.id].title}</h2>
             <p>{projectsData[currentView.id].description}</p>
@@ -639,7 +639,7 @@ export default function Projects({ onClose }: ProjectsProps) {
               <p className={styles.testimonialauthor}>- Project Smile Global Team</p>
             </div>
           </div>
-        )}
+        )} */}
       </div>
     </div>
 

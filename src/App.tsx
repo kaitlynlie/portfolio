@@ -1,11 +1,12 @@
 import { useState, useEffect } from "react";
 import styles from "./App.module.scss";
 import clsx from "clsx";
-import { briefcase, mail, projects, aboutme, info } from "./assets";
+import { briefcase, mail, projects, aboutme, info, clientwork } from "./assets";
 import Footer from "./Footer";
 import Contact from "./Contact";
 import WorkExperience from "./WorkExperience";
 import Projects from "./Projects";
+import ClientWork from "./ClientWork"
 import AboutMe from "./AboutMe";
 import Info from "./Info";
 import BootScreen from "./BootScreen";
@@ -116,6 +117,18 @@ const [screen, setScreen] = useState<"boot" | "login" | "desktop" | "bsod">("boo
           </button>
         </div>
 
+        <div className={clsx(styles.app)}>
+            <button
+              onClick={() =>
+                openWindow("clientwork", "Client Work", clientwork, <ClientWork onClose={() => closeWindow("clientwork")} />)
+              }
+            >
+            <img src={clientwork} alt="clientwork" />
+            <p>Client Work</p>
+          </button>
+        </div>
+
+
           <div className={clsx(styles.app)}>
             <button
               onClick={() =>
@@ -172,6 +185,7 @@ const [screen, setScreen] = useState<"boot" | "login" | "desktop" | "bsod">("boo
             contact: { title: "Contact Me", icon: mail, component: <Contact onClose={() => closeWindow("contact")} /> },
             workexperience: { title: "Work Experience", icon: briefcase, component: <WorkExperience onClose={() => closeWindow("workexperience")} /> },
             projects: { title: "Projects", icon: projects, component: <Projects onClose={() => closeWindow("projects")} /> },
+            clientwork: { title: "Client Work", icon: clientwork, component: <ClientWork onClose={() => closeWindow("client-work")} /> },
             aboutme: { title: "About Me", icon: aboutme, component: <AboutMe onClose={() => closeWindow("aboutme")} /> },
             info: { title: "info.txt", icon: info, component: <Info onClose={() => closeWindow("info")} /> },
           };

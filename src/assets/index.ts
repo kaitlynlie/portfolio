@@ -65,6 +65,9 @@ import atpsych from "./atpsych.avif"
 import mute from "./Mute.avif"
 import psg from "./psg.avif"
 import psgwebsite from "./psgwebsite.avif"
+import lbowebsite from "./lbo.avif"
+import cccwebsite from "./cccwebsite.avif"
+import clientwork from "./Windows Messenger.avif"
 
 export {
     home,
@@ -133,5 +136,8 @@ export {
     atpsych,
     mute,
     psg,
-    psgwebsite
+    psgwebsite,
+    lbowebsite,
+    cccwebsite,
+    clientwork
 }
